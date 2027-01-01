@@ -1,3 +1,4 @@
+//this is the merge sort code
 package Sorting;
 
 public class mergeSort {
